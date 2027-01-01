@@ -2,8 +2,8 @@
 
 **A Written Report for CS 3101N — Discrete Structures III**
 
-**Submitted to:** Katrina B. Fuentes, Ph.D.
-**Submitted by:** Khugo Sebastian E. Auditor
+**Submitted to:** Katrina B. Fuentes, Ph.D.<br>
+**Submitted by:** Khugo Sebastian E. Auditor<br>
 **Class Schedule:** 2 CS 3101N TTh 7:30–9:00 am
 
 **University of San Carlos**
